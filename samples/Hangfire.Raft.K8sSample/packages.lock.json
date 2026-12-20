@@ -13,44 +13,44 @@
       },
       "DotNext": {
         "type": "Transitive",
-        "resolved": "6.11.1",
-        "contentHash": "ALxxxTUDB7wYCqof4MpMSUwgMdqaTR9cPWfum5m3KTgAqKgUo5MVQAZWBszS9AuJLSM6TVV97pkFcNkyFNSfxQ==",
+        "resolved": "6.18.1",
+        "contentHash": "bB8kfRKBXtoIISSD6mp+Dq7vNGm2sLOtBLET5qfv9fpxAjv6seh9lDde0/7Gw68iU/OXHpYFWG5iDwMEFq3nRw==",
         "dependencies": {
-          "System.IO.Hashing": "10.0.13"
+          "System.IO.Hashing": "10.0.16"
         }
       },
       "DotNext.IO": {
         "type": "Transitive",
-        "resolved": "6.11.1",
-        "contentHash": "OYIynnufDtmMS6zu+iyIYWVtbrTQOrW79Oy8GlMTELrNjPCmyEv/qiqSQX68qG2Wd9ei2j2va7VBERRut0kJxw==",
+        "resolved": "6.18.1",
+        "contentHash": "yZU3dw10Gd78z2HiRswxsL5GsZ9UC3DjlIeuPzQi3NquDZ3hDVEhC5FaZm9N7oaPZ8NO5eHOPYHXgPk0yBsaaA==",
         "dependencies": {
-          "DotNext": "6.11.1"
+          "DotNext": "6.18.1"
         }
       },
       "DotNext.Net.Cluster": {
         "type": "Transitive",
-        "resolved": "6.11.1",
-        "contentHash": "1zcFDI3GNB9/FZN02tQAlJr6lOUDjlD3O3o0xdtETsuS3Ja6s87yQOFFk5fcDepw3/aFtFLcEA5+iUUO3JVTtw==",
+        "resolved": "6.18.1",
+        "contentHash": "UyiZiRNtO8t7BupTi2mSCGhEDNELmiFhFj9skVeelrIHroKPCmCr/zFlyRNTB/b22AVzzElSWwNGKbQrUDA9iw==",
         "dependencies": {
-          "DotNext.IO": "6.11.1",
-          "DotNext.Threading": "6.11.1",
-          "DotNext.Unsafe": "6.11.1"
+          "DotNext.IO": "6.18.1",
+          "DotNext.Threading": "6.18.1",
+          "DotNext.Unsafe": "6.18.1"
         }
       },
       "DotNext.Threading": {
         "type": "Transitive",
-        "resolved": "6.11.1",
-        "contentHash": "0wv/aySI9MnAKW61JGqvRGEiU7jAniBD0gcm2Vz8mpeQRUhngMhvbMtD2MotXntuUaWLb6Q3Z+9ZDyA1ru97oQ==",
+        "resolved": "6.18.1",
+        "contentHash": "DZRDQOF1WLSX9nl95xP2g03KfUdtGrzPUYo4I8XGrIqL4FDopPps/wCl9Z4OaqXL161+Fx+4YsWjbZyeaN8JVw==",
         "dependencies": {
-          "DotNext": "6.11.1"
+          "DotNext": "6.18.1"
         }
       },
       "DotNext.Unsafe": {
         "type": "Transitive",
-        "resolved": "6.11.1",
-        "contentHash": "JMaKNZyRmesnGK9iAOmVFhWkjbQY5+iksIMrjv2TUCVeOtXXeRVF5YIWpi3+FLy+al8thjb+tDpKwI0VT4ECtw==",
+        "resolved": "6.18.1",
+        "contentHash": "ywLsM7Pcagpsij8eng0VZahuTK14xUX6ARzAl6nkZDUQBiA2Ih9v+kctMpbBc8AYBq0e3l3yX04+ptNYxl6VsA==",
         "dependencies": {
-          "DotNext": "6.11.1"
+          "DotNext": "6.18.1"
         }
       },
       "Hangfire.Core": {
@@ -76,13 +76,13 @@
       },
       "System.IO.Hashing": {
         "type": "Transitive",
-        "resolved": "10.0.13",
-        "contentHash": "ZlcywyQ7FJmgOV2nctdfOEPGS0kRK8T2CdOoPr6F4HPYpmjSo6GQfj3yTyOzNO6B+2U84/JKSPkJJMWqLmVsMw=="
+        "resolved": "10.0.16",
+        "contentHash": "bu1jJucgnXHL1SYdQhNoIc996eWpeq8VibqDpXvd2k31/jpSpBCJHk+ABh78tI0OuUcPtMv0ZX9apZS0h70P8w=="
       },
       "Hangfire.Community.Raft": {
         "type": "Project",
         "dependencies": {
-          "DotNext.Net.Cluster": "[6.11.1, )",
+          "DotNext.Net.Cluster": "[6.18.1, )",
           "Hangfire.Core": "[1.8.*, )"
         }
       }
